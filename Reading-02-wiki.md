@@ -1,6 +1,6 @@
 # JQuery Overview
 
-JQuery is a light wait library that allows for you to implement JavaScript in a quicker and more efficient manner. 
+JQuery is a lightweight library that allows for you to implement JavaScript in a quicker and more efficient manner. 
 Things JQuery allows
 * Selection of Elements
 Simplifies the use of CSS selectors to edit elements which allows more flexibility
